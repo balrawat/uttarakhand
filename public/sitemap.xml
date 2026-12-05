@@ -1,47 +1,23 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
   <url>
-    <loc>http://localhost:1313/uttarakhand/tags/bawan-garh/</loc>
+    <loc>http://localhost:1313/posts/history-of-pauri-garhwal-and-rikhnikhal/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/uttarakhand/categories/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/uttarakhand/posts/history-of-pauri-garhwal-and-rikhnikhal/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/</loc>
     <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/uttarakhand/tags/garhwal/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/uttarakhand/tags/garhwal-rifles/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/uttarakhand/tags/himalayan-history/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/uttarakhand/tags/patti-administration/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/uttarakhand/categories/pauri-garhwal/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/uttarakhand/posts/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/uttarakhand/categories/rikhnikhal/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/uttarakhand/tags/rikhnikhal/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/uttarakhand/tags/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/uttarakhand/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/uttarakhand/categories/uttarakhand-history/</loc>
-    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>
