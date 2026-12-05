@@ -1,0 +1,34 @@
+baseURL = "https://balrawat.github.io/uttarakhand/"
+languageCode = "en-us"
+title = "Uttarakhand & Garhwal History Archive"
+theme = "PaperMod"
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowToc = true
+  TocOpen = true
+
+[params.homeInfoParams]
+  Title = "Echoes in the Pines"
+  Content = "A living archive documenting the history, Pattis, villages, and cultural heritage of Pauri Garhwal, Rikhnikhal, and Uttarakhand."
+
+[[menu.main]]
+  identifier = "posts"
+  name = "Articles"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "archives"
+  name = "Timeline"
+  url = "/archives/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "tags"
+  name = "Tags"
+  url = "/tags/"
+  weight = 30
